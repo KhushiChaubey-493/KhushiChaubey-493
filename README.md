@@ -10,7 +10,7 @@ BCA student (2027) from Varanasi. I build frontend projects with HTML, CSS and J
 
 ## Projects
 - [Portfolio](https://khushichaubey-493.github.io/Personal-Portfolio-Website/)
-- [RoKo-Foodies](https://khushichaubey-493.github.io/RoKo-Foodies/)
+- [RoKo-Foodies](https://roko-foodies.whf.bz/index.php)
 - [Weather App](https://khushichaubey-493.github.io/WEATHER-APP/)
 - [GitHub Profile Search](https://khushichaubey-493.github.io/GitHub-Search-Profile/)
 
